@@ -1,0 +1,7 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "SPDTpushbutton")(type "KiCad")(uri "/Users/diego_malagon/Documents/GitHub/External/miscLibraries/SPDTpushbutton/footprints.pretty")(options "")(descr ""))
+  (lib (name "ABM8_40_000MHZ_B2_T")(type "KiCad")(uri "/Users/diego_malagon/Documents/GitHub/External/miscLibraries/ABM8_40_000MHZ_B2_T")(options "")(descr ""))
+  (lib (name "GRM0335C1H1R0BA01D")(type "KiCad")(uri "/Users/diego_malagon/Documents/GitHub/External/miscLibraries/GRM0335C1H1R0BA01D")(options "")(descr ""))
+  (lib (name "LQP03TN2N0B02D")(type "KiCad")(uri "/Users/diego_malagon/Documents/GitHub/External/miscLibraries/LQP03TN2N0B02D")(options "")(descr ""))
+)
